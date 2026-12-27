@@ -1,0 +1,26 @@
+﻿partido,corredor,distancia_km,sla_dias_habiles
+Ciudad Autónoma de Buenos Aires,CABA,9,1
+Avellaneda,Sur,3,1
+Lanús,Sur,7,1
+Lomas de Zamora,Sur,13,1
+Quilmes,Sur,14,1
+Almirante Brown,Sur,22,1
+Esteban Echeverría,Sur,25,1
+Berazategui,Sur,24,1
+Florencio Varela,Sur,28,1
+La Matanza,Oeste,22,2
+Tres de Febrero,Oeste,22,2
+Morón,Oeste,27,2
+Hurlingham,Oeste,29,2
+Ituzaingó,Oeste,32,2
+Merlo,Oeste,38,2
+Vicente López,Norte,20,2
+San Isidro,Norte,26,2
+San Fernando,Norte,31,2
+Tigre,Norte,36,2
+Escobar,Norte,55,2
+Pilar,Noroeste,58,2
+San Miguel,Noroeste,38,2
+José C. Paz,Noroeste,43,2
+Malvinas Argentinas,Noroeste,40,2
+Moreno,Noroeste,47,2
