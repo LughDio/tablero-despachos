@@ -32,6 +32,12 @@ Están definidos en [definiciones de indicadores](docs/definiciones-kpi.md), con
 - [ ] Tablero en Power BI
 - [ ] Hallazgos, capturas y resumen de una página
 
+## Cómo usar los datos
+
+1. Descargá el proyecto desde el botón verde **Code › Download ZIP** y descomprimilo.
+2. En Excel, andá a **Datos › Obtener datos › Desde archivo › Desde carpeta** y elegí la carpeta `datos/envios`. Con **Combinar** se juntan los 12 meses en una sola tabla.
+3. Las otras tablas (`incidencias`, `clientes`, `transportistas` y `zonas`) se cargan con **Datos › Desde texto/CSV**.
+
 ## Herramientas
 
 Excel con Power Query y Power BI Desktop. Todo gratis.
